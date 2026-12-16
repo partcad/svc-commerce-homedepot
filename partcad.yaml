@@ -1,5 +1,20 @@
 partcad: ">=0.8.0"
 name: //pub/svc/commerce/homedepot
+
+# The wood each product of lumber and plywood below is: the option of the
+# standard's 'material' parameter it is sold as, a species from
+# //pub/std/manufacturing/material/wood. Named on the alias, it makes the alias
+# one of that species of the size, which is what a part cut from it names as its
+# stock. PartCAD 0.10.43 is the release that reads both - that catalogue, and an
+# alias's own values as part of what it is bought as - so an older one is shown
+# the aliases of the sizes alone, as before.
+{% set wood = partcad_version_major is defined and partcad_version_at_least("0.10.43") %}
+{% macro species(name) %}
+{% if wood %}
+    with:
+      material: "//pub/std/manufacturing/material/wood:{{ name }}"
+{% endif %}
+{% endmacro %}
 desc: The Home Depot online store.
 
 docs:
@@ -9,15 +24,29 @@ docs:
 
     Its dimensional lumber and plywood are published as aliases of the sizes
     the standard names in `//pub/std/imperial/dimensional-lumber/stock`, each
-    with the SKU it is sold under. A part cut to size names the standard size
-    as its stock, and lists this store among its package's `suppliers:` -- so
-    it is bought here, or at any other store that publishes an alias of the
-    same size (Lowe's does):
+    with the SKU it is sold under and the wood it is: the standard's
+    `material`, a species from `//pub/std/manufacturing/material/wood`.
+
+    | Part                | Sold as                         | Wood                           |
+    |---------------------|---------------------------------|--------------------------------|
+    | `lumber/2x4x8`      | #2 Premium Grade Fir            | `douglas-fir-larch`            |
+    | `lumber/2x4x20`     | #2 Premium Grade Hem-Fir        | `hem-fir`                      |
+    | `lumber/2x6x8`      | #2 Premium Grade Fir            | `douglas-fir-larch`            |
+    | `lumber/4x4x8`      | #2 Premium Grade Fir            | `douglas-fir-larch`            |
+    | `plywood/23-32x4x8` | BC Sanded Pine Plywood          | `southern-yellow-pine-plywood` |
+
+    "Fir" names no species group; it is taken to be Douglas fir-larch, which is
+    what Lowe's names as the fir of its 4x4.
+
+    A part cut to size names the standard size, in the wood it wants, as its
+    stock, and lists this store among its package's `suppliers:` -- so it is
+    bought here, or at any other store that publishes an alias of the same size
+    in the same wood (Lowe's does, for a Douglas fir-larch 4x4):
 
     ```yaml
     manufacturing:
       method: subtractive
-      source: //pub/std/imperial/dimensional-lumber/stock:lumber/4x4x8
+      source: "//pub/std/imperial/dimensional-lumber/stock:lumber/4x4x8;material=//pub/std/manufacturing/material/wood:douglas-fir-larch"
       cut:
         cuts:
           - along: +Y
@@ -283,6 +312,10 @@ parts:
     vendor: homedepot
     sku: "202094172"
     count_per_sku: 1
+    # Sold as "Fir", which names no species group. Taken to be Douglas
+    # fir-larch, as Lowe's names the fir of its 8 ft. 4x4; where the grade
+    # stamp on the boards says Hem-Fir, this is "hem-fir".
+{{ species("douglas-fir-larch") }}
 
   lumber/2x4x20:
     desc: "2 in. x 4 in. x 20 ft. #2 Premium Grade Hem-Fir Dimensional Lumber"
@@ -292,6 +325,8 @@ parts:
     vendor: homedepot
     sku: "202083072"
     count_per_sku: 1
+    # Sold as Hem-Fir.
+{{ species("hem-fir") }}
 
   lumber/2x6x8:
     desc: "2 in. x 6 in. x 8 ft. #2 Premium Grade Fir Dimensional Lumber"
@@ -301,6 +336,8 @@ parts:
     vendor: homedepot
     sku: "100026460"
     count_per_sku: 1
+    # Sold as "Fir": Douglas fir-larch, as the 2x4x8 above.
+{{ species("douglas-fir-larch") }}
 
   lumber/4x4x8:
     desc: "4 in. x 4 in. x 8 ft. #2 Premium Grade Fir Dimensional Lumber"
@@ -310,6 +347,8 @@ parts:
     vendor: homedepot
     sku: "202094374"
     count_per_sku: 1
+    # Sold as "Fir": Douglas fir-larch, as the 2x4x8 above.
+{{ species("douglas-fir-larch") }}
 
   plywood/23-32x4x8:
     desc: 23/32 in. x 4 ft. x 8 ft. BC Sanded Pine Plywood
@@ -319,6 +358,9 @@ parts:
     vendor: homedepot
     sku: "100061386"
     count_per_sku: 1
+    # Sold as pine plywood: Plytanium is Georgia-Pacific's, made from southern
+    # yellow pine.
+{{ species("southern-yellow-pine-plywood") }}
 
 assemblies:
   hardware/fasteners/fastener_assembly:
