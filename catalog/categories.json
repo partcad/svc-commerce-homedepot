@@ -1,0 +1,300 @@
+{
+ "departments": [
+  {
+   "name": "Building Materials",
+   "slug": "building-materials",
+   "path": "Building-Materials",
+   "id": "aqns",
+   "children": [
+    {
+     "name": "Building Hardware",
+     "slug": "building-hardware",
+     "path": "Building-Materials-Building-Hardware",
+     "id": "aqzs",
+     "children": [
+      {
+       "name": "Joist Hangers",
+       "slug": "joist-hangers",
+       "path": "Building-Materials-Building-Hardware-Joist-Hangers",
+       "id": "aqxb",
+       "children": []
+      },
+      {
+       "name": "Metal Straps",
+       "slug": "metal-straps",
+       "path": "Building-Materials-Building-Hardware-Metal-Straps",
+       "id": "aqta",
+       "children": []
+      },
+      {
+       "name": "Post Brackets",
+       "slug": "post-brackets",
+       "path": "Building-Materials-Building-Hardware-Post-Brackets",
+       "id": "c8hv",
+       "children": [
+        {
+         "name": "Post Bases",
+         "slug": "post-bases",
+         "path": "Building-Materials-Building-Hardware-Post-Brackets-Post-Bases",
+         "id": "c8hs",
+         "children": []
+        },
+        {
+         "name": "Post Cap Connectors",
+         "slug": "post-cap-connectors",
+         "path": "Building-Materials-Building-Hardware-Post-Brackets-Post-Cap-Connectors",
+         "id": "c8hu",
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Wood Connectors",
+       "slug": "wood-connectors",
+       "path": "Building-Materials-Building-Hardware-Wood-Connectors",
+       "id": "aq9x",
+       "children": []
+      },
+      {
+       "name": "Corner Braces",
+       "slug": "corner-braces",
+       "path": "Building-Materials-Building-Hardware-Corner-Braces",
+       "id": "c8hr",
+       "children": []
+      },
+      {
+       "name": "Nail Plates",
+       "slug": "nail-plates",
+       "path": "Building-Materials-Building-Hardware-Nail-Plates",
+       "id": "c8ht",
+       "children": []
+      },
+      {
+       "name": "Mending Plates",
+       "slug": "mending-plates",
+       "path": "Building-Materials-Building-Hardware-Mending-Plates",
+       "id": "asc4",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hardware",
+   "slug": "hardware",
+   "path": "Hardware",
+   "id": "c21m",
+   "children": [
+    {
+     "name": "Fasteners",
+     "slug": "fasteners",
+     "path": "Hardware-Fasteners",
+     "id": "c255",
+     "children": [
+      {
+       "name": "Anchors",
+       "slug": "anchors",
+       "path": "Hardware-Fasteners-Anchors",
+       "id": "c2e5",
+       "children": [
+        {
+         "name": "Masonry Anchors",
+         "slug": "masonry-anchors",
+         "path": "Hardware-Fasteners-Anchors-Masonry-Anchors",
+         "id": "2fkp96c",
+         "children": [
+          {
+           "name": "Concrete Screws",
+           "slug": "concrete-screws",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Concrete-Screws",
+           "id": "2fkpeb7",
+           "children": []
+          },
+          {
+           "name": "Sleeve Anchors",
+           "slug": "sleeve-anchors",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Sleeve-Anchors",
+           "id": "2fkpeb2",
+           "children": []
+          },
+          {
+           "name": "Cast in Place Anchors",
+           "slug": "cast-in-place-anchors",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Cast-in-Place-Anchors",
+           "id": "2fkpfol",
+           "children": [
+            {
+             "name": "Rod Anchors",
+             "slug": "rod-anchors",
+             "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Cast-in-Place-Anchors-Rod-Anchors",
+             "id": "2fkpfow",
+             "children": []
+            }
+           ]
+          },
+          {
+           "name": "Drop In Anchors",
+           "slug": "drop-in-anchors",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Drop-In-Anchors",
+           "id": "2fkpeb3",
+           "children": []
+          },
+          {
+           "name": "Threaded Rod Hangers",
+           "slug": "threaded-rod-hangers",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Threaded-Rod-Hangers",
+           "id": "2fkpeba",
+           "children": []
+          },
+          {
+           "name": "Specialty Anchors",
+           "slug": "specialty-anchors",
+           "path": "Hardware-Fasteners-Anchors-Masonry-Anchors-Specialty-Anchors",
+           "id": "2fkpeb9",
+           "children": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Screws",
+       "slug": "screws",
+       "path": "Hardware-Fasteners-Screws",
+       "id": "c2b0",
+       "children": [
+        {
+         "name": "Wood Screws",
+         "slug": "wood-screws",
+         "path": "Hardware-Fasteners-Screws-Wood-Screws",
+         "id": "c2bl",
+         "children": []
+        },
+        {
+         "name": "Deck Screws",
+         "slug": "deck-screws",
+         "path": "Hardware-Fasteners-Screws-Deck-Screws",
+         "id": "c9n0",
+         "children": [
+          {
+           "name": "Wood Deck Screws",
+           "slug": "wood-deck-screws",
+           "path": "Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws",
+           "id": "2fkpe61",
+           "children": []
+          }
+         ]
+        },
+        {
+         "name": "Structural Screws",
+         "slug": "structural-screws",
+         "path": "Hardware-Fasteners-Screws-Structural-Screws",
+         "id": "2fkpe5x",
+         "children": []
+        },
+        {
+         "name": "Lag Bolts",
+         "slug": "lag-bolts",
+         "path": "Hardware-Fasteners-Screws-Lag-Bolts",
+         "id": "c2ha",
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Nails",
+       "slug": "nails",
+       "path": "Hardware-Fasteners-Nails",
+       "id": "c2dx",
+       "children": [
+        {
+         "name": "Specialty Nails",
+         "slug": "specialty-nails",
+         "path": "Hardware-Fasteners-Nails-Specialty-Nails",
+         "id": "c2dv",
+         "children": []
+        },
+        {
+         "name": "Joist Hanger Nails",
+         "slug": "joist-hanger-nails",
+         "path": "Hardware-Fasteners-Nails-Joist-Hanger-Nails",
+         "id": "cld2",
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Collated Fasteners",
+       "slug": "collated-fasteners",
+       "path": "Hardware-Fasteners-Collated-Fasteners",
+       "id": "c282",
+       "children": [
+        {
+         "name": "Collated Screws",
+         "slug": "collated-screws",
+         "path": "Hardware-Fasteners-Collated-Fasteners-Collated-Screws",
+         "id": "c2c5",
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Nuts",
+       "slug": "nuts",
+       "path": "Hardware-Fasteners-Nuts",
+       "id": "c2el",
+       "children": [
+        {
+         "name": "Coupling Nuts",
+         "slug": "coupling-nuts",
+         "path": "Hardware-Fasteners-Nuts-Coupling-Nuts",
+         "id": "c2gl",
+         "children": []
+        },
+        {
+         "name": "Flange Nuts",
+         "slug": "flange-nuts",
+         "path": "Hardware-Fasteners-Nuts-Flange-Nuts",
+         "id": "2fkomlu",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lumber & Composites",
+   "slug": "lumber-composites",
+   "path": "Lumber-Composites",
+   "id": "bqpg",
+   "children": [
+    {
+     "name": "Decking",
+     "slug": "decking",
+     "path": "Lumber-Composites-Decking",
+     "id": "bqmg",
+     "children": [
+      {
+       "name": "Deck Hardware",
+       "slug": "deck-hardware",
+       "path": "Lumber-Composites-Decking-Deck-Hardware",
+       "id": "bqpr",
+       "children": [
+        {
+         "name": "Deck Screws",
+         "slug": "deck-screws",
+         "path": "Lumber-Composites-Decking-Deck-Hardware-Deck-Screws",
+         "id": "bqmj",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

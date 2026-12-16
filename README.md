@@ -85,6 +85,53 @@ take, in from an edge (`fromEdge`) and into the board (`drive`):
 ```
 
 
+## Home Depot's categories, and the brands' parts in them
+
+Home Depot's own categories are packages, as homedepot.com has them - its
+departments (`building-materials`, `hardware`, `lumber-composites`) and the
+categories below them, such as
+`//pub/svc/commerce/homedepot/building-materials/building-hardware/joist-hangers` -
+and each lists the products homedepot.com lists in it today of a brand PartCAD
+has the parts of, each a part of type `alias` of the brand's own part with the
+SKU Home Depot sells it under (its item ID) and as many to the SKU as its title
+says:
+
+```shell
+$ pc list parts //pub/svc/commerce/homedepot/building-materials/building-hardware/joist-hangers
+	lus26     Simpson Strong-Tie LUS Galvanized Face-Mount Joist Hanger for 2x6 Nominal Lumber
+	lus26z    Simpson Strong-Tie LUS ZMAX Galvanized ... (drawn as LUS26, of which it is another finish)
+	...
+```
+
+Today that brand is Simpson Strong-Tie, whose parts are its American range in
+[`//pub/svc/commerce/simpson-strong-tie/us`](https://github.com/partcad/svc-commerce-simpson-strong-tie),
+each built from the product's own 3D model: 687 of the 883 products Home Depot
+sells of it. A product sold under a code of Home Depot's own is the part of
+the code it is a pack of (`SDWS22600DB-R50`, fifty `SDWS22600DB`) or another
+finish of (`LUS26Z`, the ZMAX finish of `LUS26`), and says so; one whose stated
+size differs from the part's (a 25 ft. coil of a strap sold in 150 ft. ones),
+or that Simpson Strong-Tie has no 3D model of, is not listed. Being an alias of
+the brand's part is what makes Home Depot a place to buy it: an assembly names
+the part itself, and `pc supply find` and `pc supply quote` find Home Depot
+with nothing more to declare:
+
+```shell
+$ pc supply quote --provider //pub/svc/commerce/homedepot:homedepot \
+    //pub/svc/commerce/simpson-strong-tie/us:LUS26#4 //pub/svc/commerce/simpson-strong-tie/us:SDWS22600DB#100
+...
+INFO:		//pub/svc/commerce/homedepot:homedepot: HD100351742799: $107.62
+INFO:			//pub/svc/commerce/simpson-strong-tie/us:LUS26#4 (as ...joist-hangers:lus26: homedepot 100374889)
+```
+
+`catalog.py` serves them. What it keeps is what does not change from one day
+to the next - the categories (`catalog/categories.json`) and which of a brand's
+parts each of its model numbers is (`catalog/<brand>.json`) - and
+`catalog/update.py` writes both, from homedepot.com's listings of the brand and
+the brand's own index; the products in a category are asked of homedepot.com
+when it is listed, and kept for a day. Naming a product (its model number:
+`lus26z`) and searching ask homedepot.com's search. Simpson Strong-Tie's
+American range is served to users in the United States.
+
 ## Usage
 Get an estimate for a hex nut:
 
