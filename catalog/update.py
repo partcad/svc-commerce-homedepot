@@ -25,8 +25,9 @@ change from one day to the next, and is nobody's business but this script's:
   are the ones its title states.
 
 <index.json> is the brand's index of parts: for Simpson Strong-Tie, its
-American range's (catalogs/strongtie-us.json of github.com/partcad/
-svc-commerce-sap), by default from a checkout of it beside this one.
+American range's (catalogs/us.json of github.com/partcad/
+svc-commerce-simpson-strong-tie), by default from a checkout of it beside this
+one.
 homedepot.com is asked with this script's own User-Agent, a page a second.
 """
 
@@ -50,7 +51,7 @@ BRANDS = {
         "id": "615",
         "path": "Simpson-Strong-Tie",
         "source": "//pub/svc/commerce/simpson-strong-tie/us",
-        "index": os.path.join(HERE, "..", "..", "svc-commerce-sap", "catalogs", "strongtie-us.json"),
+        "index": os.path.join(HERE, "..", "..", "svc-commerce-simpson-strong-tie", "catalogs", "us.json"),
     },
 }
 
