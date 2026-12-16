@@ -44,6 +44,14 @@ docs:
         how: { selfScrew: true }
     ```
 
+    Its Simpson Strong-Tie products are the child package `simpson-strong-tie`:
+    aliases of Simpson Strong-Tie's own parts in
+    `//pub/svc/commerce/simpson-strong-tie/us`, each with the SKU this store
+    sells it under - so `pc supply quote` of
+    `//pub/svc/commerce/simpson-strong-tie/us:LUS26` finds this store with
+    nothing more to declare. Simpson Strong-Tie's American range, and so these
+    aliases, are served to users in the United States.
+
   usage: |
     Get an estimate for 4 mm-0.7 Zinc-Plated Metric Hex Nut:
 

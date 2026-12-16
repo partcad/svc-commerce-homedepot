@@ -77,6 +77,34 @@ take, in from an edge (`fromEdge`) and into the board (`drive`):
 ```
 
 
+## Simpson Strong-Tie
+
+`//pub/svc/commerce/homedepot/simpson-strong-tie` is Home Depot's Simpson Strong-Tie products, 686
+of them, as aliases of Simpson Strong-Tie's own parts in
+[`//pub/svc/commerce/simpson-strong-tie/us`](https://github.com/partcad/svc-commerce-simpson-strong-tie):
+its American range, a part per product code built from the product's own 3D
+model (IFC). Each alias is the SKU Home Depot sells it under, with as many to the
+SKU as its listing says; a product sold under a code of Home Depot's own is the part
+of the code it is a pack of (`SDWS22600DB-R50`, fifty `SDWS22600DB`) or another
+finish of (`LUS26Z`, the ZMAX finish of `LUS26`), and says so.
+
+Being an alias of Simpson Strong-Tie's part is what makes Home Depot a place to buy
+it: an assembly names the part itself, and `pc supply find` and
+`pc supply quote` find Home Depot with nothing more to declare:
+
+```shell
+$ pc supply find //pub/svc/commerce/simpson-strong-tie/us:LUS26
+...
+INFO:partcad://pub/svc/commerce/simpson-strong-tie/us:LUS26#1:
+		//pub/svc/commerce/homedepot:homedepot
+		//pub/svc/commerce/lowes:lowes
+```
+
+Simpson Strong-Tie's American range is served to users in the United States
+only, so these aliases are too. They are written by `simpson-strong-tie/update.py`, from
+homedepot.com's listings of the brand and the range's index; run it again to
+bring them up to date.
+
 ## Usage
 Get an estimate for a hex nut:
 
