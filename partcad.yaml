@@ -44,13 +44,12 @@ docs:
         how: { selfScrew: true }
     ```
 
-    Its Simpson Strong-Tie products are the child package `simpson-strong-tie`:
-    aliases of Simpson Strong-Tie's own parts in
-    `//pub/svc/commerce/simpson-strong-tie/us`, each with the SKU this store
-    sells it under - so `pc supply quote` of
-    `//pub/svc/commerce/simpson-strong-tie/us:LUS26` finds this store with
-    nothing more to declare. Simpson Strong-Tie's American range, and so these
-    aliases, are served to users in the United States.
+    Home Depot's categories are packages too, as homedepot.com has them
+    (`building-materials/building-hardware/joist-hangers`, ...), each listing,
+    as homedepot.com does today, the products of brands PartCAD has the parts
+    of, as aliases of them (Simpson Strong-Tie's, for users in the United
+    States) - so `pc supply quote` of
+    `//pub/svc/commerce/simpson-strong-tie/us:LUS26` finds this store.
 
   usage: |
     Get an estimate for 4 mm-0.7 Zinc-Plated Metric Hex Nut:
@@ -75,6 +74,21 @@ dependencies:
     onlyInRoot: true
     type: git
     url: https://github.com/partcad/partcad-index.git
+  # Home Depot's departments, as homedepot.com has them, and the categories
+  # below them: each one lists Home Depot's products of the brands PartCAD has
+  # the parts of (see catalog.py).
+  building-materials:
+    type: external
+    plugin: :catalog_building_materials
+    desc: Home Depot's Building Materials department, by its categories.
+  hardware:
+    type: external
+    plugin: :catalog_hardware
+    desc: Home Depot's Hardware department, by its categories.
+  lumber-composites:
+    type: external
+    plugin: :catalog_lumber_composites
+    desc: Home Depot's Lumber & Composites department, by its categories.
 
 # The store supplies its own products: a part of this package is looked for at
 # the providers this package lists.
@@ -87,6 +101,37 @@ providers:
     parameters:
       discountCode:
         type: string
+
+repositories:
+  # Home Depot's categories (catalog/categories.json), each listing
+  # homedepot.com's products in it that are a brand's parts
+  # (catalog/<brand>.json), as aliases of them. One department to an enrich of
+  # it: a dependency names a plugin, and a department is the top of a tree of
+  # categories.
+  catalog:
+    type: basic
+    path: catalog.py
+    desc: Home Depot's categories, each listing its products of a brand PartCAD has the parts of, as aliases of them.
+    parameters:
+      department:
+        type: string
+        default: ""
+        desc: Which of Home Depot's departments, as catalog/categories.json names it.
+  catalog_building_materials:
+    type: enrich
+    source: catalog
+    with:
+      department: building-materials
+  catalog_hardware:
+    type: enrich
+    source: catalog
+    with:
+      department: hardware
+  catalog_lumber_composites:
+    type: enrich
+    source: catalog
+    with:
+      department: lumber-composites
 
 render:
   readme:
