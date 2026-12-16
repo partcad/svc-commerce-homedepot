@@ -244,3 +244,35 @@ def test_it_says_who_it_is(ask, site):
 
 def test_caps():
     assert runpy.run_path(str(SCRIPT), init_globals={"request": {}}, run_name="caps")["output"] == {}
+
+
+# --- catalog/update.py: what it keeps of the brand's index ------------------------------------
+
+
+def test_a_part_the_brand_s_index_refuses_is_no_part_to_alias(tmp_path, capsys):
+    """The brand's catalogue leaves it out - its model is not what PartCAD takes as a part - so no alias names it."""
+    folder = tmp_path / "catalog"
+    folder.mkdir()
+    shutil.copy(PACKAGE / "catalog" / "update.py", folder / "update.py")
+    mapping = dict(
+        BRAND,
+        models={
+            "CBGT7-7.5": {"code": "CBGT7-7.5"},
+            "CBGT7-7.5Z": {"code": "CBGT7-7.5", "as": "finish"},
+            "LUS26": {"code": "LUS26"},
+        },
+    )
+    (folder / "simpson-strong-tie.json").write_text(json.dumps(mapping), encoding="utf-8")
+    index = {
+        "parts": {"CBGT7-7.5": {}, "LUS26": {}},
+        "refused": {"CBGT7-7.5": {"reason": "its model is 4 solids, and a part is one", "checked": "2026-12-16"}},
+    }
+    (tmp_path / "us.json").write_text(json.dumps(index), encoding="utf-8")
+    update = runpy.run_path(str(folder / "update.py"), run_name="update")
+    assert update["parts_in"](index) == {"LUS26": {}}
+    assert update["main"](["update.py", "prune", "simpson-strong-tie", str(tmp_path / "us.json")]) == 0
+    kept = json.loads((folder / "simpson-strong-tie.json").read_text(encoding="utf-8"))
+    assert kept["models"] == {"LUS26": {"code": "LUS26"}} and kept["source"] == mapping["source"]
+    err = capsys.readouterr().err
+    assert "left out: CBGT7-7.5Z, drawn as CBGT7-7.5: its model is 4 solids, and a part is one" in err
+    assert "2 models left out of" in err

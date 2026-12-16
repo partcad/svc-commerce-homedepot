@@ -7,6 +7,7 @@
 """Rewrite catalog/categories.json and a brand's mapping from homedepot.com and the brand's own index.
 
     python3 catalog/update.py simpson-strong-tie [<index.json>]
+    python3 catalog/update.py prune simpson-strong-tie [<index.json>]
 
 What catalog.py serves is Home Depot's categories, as the website has them,
 and in each of them the products Home Depot lists there of a brand whose own
@@ -27,7 +28,10 @@ change from one day to the next, and is nobody's business but this script's:
 <index.json> is the brand's index of parts: for Simpson Strong-Tie, its
 American range's (catalogs/us.json of github.com/partcad/
 svc-commerce-simpson-strong-tie), by default from a checkout of it beside this
-one.
+one. A part the index refuses - its model is not what PartCAD takes as a part,
+and the brand's catalogue leaves it out - is no part to alias, and the products
+that would be it are left out too; 'prune' leaves them out of the mapping there
+is, and asks homedepot.com nothing.
 homedepot.com is asked with this script's own User-Agent, a page a second.
 """
 
@@ -242,13 +246,56 @@ def merged(old, new):
     return old
 
 
+def parts_in(index):
+    """{code: part} of a brand's index, without the parts it refuses: the brand's catalogue does not serve them."""
+    refused = index.get("refused") or {}
+    return {code: part for code, part in index["parts"].items() if code not in refused}
+
+
+def write_mapping(name, mapping):
+    with open(os.path.join(HERE, "%s.json" % name), "w", encoding="utf-8") as f:
+        json.dump(mapping, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+
+
+def prune(name, brand, index):
+    """Leave out of a brand's mapping the models that are parts its index refuses."""
+    with open(os.path.join(HERE, "%s.json" % name), "r", encoding="utf-8") as f:
+        mapping = json.load(f)
+    parts = parts_in(index)
+    gone = sorted(model for model, known in mapping["models"].items() if known["code"] not in parts)
+    for model in gone:
+        print(
+            "left out: %s, drawn as %s: %s" % (model, mapping["models"][model]["code"], refusal(index, model, mapping)),
+            file=sys.stderr,
+        )
+        del mapping["models"][model]
+    write_mapping(name, mapping)
+    print("%d models left out of %s" % (len(gone), brand["source"]), file=sys.stderr)
+    return 0
+
+
+def refusal(index, model, mapping):
+    code = mapping["models"][model]["code"]
+    entry = (index.get("refused") or {}).get(code)
+    if entry is None:
+        return "the index has no such part"
+    return entry.get("reason") if isinstance(entry, dict) else entry
+
+
 def main(argv):
+    pruning = len(argv) > 1 and argv[1] == "prune"
+    if pruning:
+        argv = argv[:1] + argv[2:]
     if len(argv) < 2 or argv[1] not in BRANDS:
         print(__doc__, file=sys.stderr)
         return 2
     name, brand = argv[1], BRANDS[argv[1]]
     with open(argv[2] if len(argv) > 2 else brand["index"], "r", encoding="utf-8") as f:
-        parts = json.load(f)["parts"]
+        index = json.load(f)
+    if pruning:
+        return prune(name, brand, index)
+    parts = parts_in(index)
     nodes, products = tree(brand, set(), "/b/%s/N-5yc1vZ%s" % (brand["path"], brand["id"]))
     models, items, left = {}, set(), []
     for item, product in sorted(products.items()):
@@ -270,9 +317,7 @@ def main(argv):
         f.write("\n")
     mapping = {k: brand[k] for k in ("brand", "id", "path", "source")}
     mapping["models"] = dict(sorted(models.items()))
-    with open(os.path.join(HERE, "%s.json" % name), "w", encoding="utf-8") as f:
-        json.dump(mapping, f, indent=1, ensure_ascii=False)
-        f.write("\n")
+    write_mapping(name, mapping)
     for line in left:
         print("left out: " + line, file=sys.stderr)
     print("%d of %d products are parts of %s" % (len(items), len(products), brand["source"]), file=sys.stderr)
