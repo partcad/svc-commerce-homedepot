@@ -108,21 +108,6 @@
   "A88": {
    "code": "A88"
   },
-  "ABA44RZ": {
-   "code": "ABA44RZ"
-  },
-  "ABA44Z": {
-   "code": "ABA44Z"
-  },
-  "ABA46Z": {
-   "code": "ABA46Z"
-  },
-  "ABA66Z": {
-   "code": "ABA66Z"
-  },
-  "ABL4-1": {
-   "code": "ABL4-1"
-  },
   "ABU1010RZ": {
    "code": "ABU1010RZ"
   },
@@ -144,20 +129,8 @@
   "ABW44RZ": {
    "code": "ABW44RZ"
   },
-  "ABW44Z": {
-   "code": "ABW44Z"
-  },
   "ABW46RZ": {
    "code": "ABW46RZ"
-  },
-  "ABW46Z": {
-   "code": "ABW46Z"
-  },
-  "ABW66RZ": {
-   "code": "ABW66RZ"
-  },
-  "ABW66Z": {
-   "code": "ABW66Z"
   },
   "AC4": {
    "code": "AC4"
@@ -192,18 +165,6 @@
   },
   "APB1010R": {
    "code": "APB1010R"
-  },
-  "APB44": {
-   "code": "APB44"
-  },
-  "APB44R": {
-   "code": "APB44R"
-  },
-  "APB66": {
-   "code": "APB66"
-  },
-  "APB66R": {
-   "code": "APB66R"
   },
   "APB88": {
    "code": "APB88"
@@ -262,9 +223,6 @@
   "APLH26R": {
    "code": "APLH26R"
   },
-  "APRTA12": {
-   "code": "APRTA12"
-  },
   "APRTA2": {
    "code": "APRTA2"
   },
@@ -301,26 +259,11 @@
   "APVB1010R": {
    "code": "APVB1010R"
   },
-  "APVB44": {
-   "code": "APVB44"
-  },
   "APVB44DSP": {
    "code": "APVB44DSP"
   },
-  "APVB44R": {
-   "code": "APVB44R"
-  },
-  "APVB66": {
-   "code": "APVB66"
-  },
   "APVB66DSP": {
    "code": "APVB66DSP"
-  },
-  "APVB66R": {
-   "code": "APVB66R"
-  },
-  "APVB88": {
-   "code": "APVB88"
   },
   "APVB88R": {
    "code": "APVB88R"
@@ -375,9 +318,6 @@
   },
   "BA3.56/11.88": {
    "code": "BA3.56/11.88"
-  },
-  "BA410": {
-   "code": "BA410"
   },
   "BC4": {
    "code": "BC4"
@@ -434,14 +374,6 @@
   "BT-R100": {
    "code": "BT-R100"
   },
-  "BVLZ-KT1": {
-   "code": "BVLZ",
-   "as": "pack"
-  },
-  "BVLZ-KT4": {
-   "code": "BVLZ",
-   "as": "pack"
-  },
   "CB1010": {
    "code": "CB1010"
   },
@@ -473,21 +405,8 @@
    "code": "CB88",
    "as": "finish"
   },
-  "CBSQ88-SDS2": {
-   "code": "CBSQ88-SDS2"
-  },
-  "CBSQ88-SDS2HDG": {
-   "code": "CBSQ88-SDS2",
-   "as": "finish"
-  },
   "CBST44Z": {
    "code": "CBST44Z"
-  },
-  "CBST46Z": {
-   "code": "CBST46Z"
-  },
-  "CBST66Z": {
-   "code": "CBST66Z"
   },
   "CC44HDG": {
    "code": "CC44",
@@ -520,21 +439,8 @@
    "code": "CCQ46SDS2.5",
    "as": "pack"
   },
-  "CCQM5.50-SDSHDG": {
-   "code": "CCQM5.50-SDS",
-   "as": "finish"
-  },
   "CF-R": {
    "code": "CF-R"
-  },
-  "CJT4ZL": {
-   "code": "CJT4ZL"
-  },
-  "CJT5ZL": {
-   "code": "CJT5ZL"
-  },
-  "CJT5ZS": {
-   "code": "CJT5ZS"
   },
   "CMST12": {
    "code": "CMST12"
@@ -549,43 +455,8 @@
    "code": "CNW5/8-1/2",
    "as": "kit"
   },
-  "CPS4-R": {
-   "code": "CPS4",
-   "as": "pack"
-  },
   "CPS46": {
    "code": "CPS46"
-  },
-  "CPS6": {
-   "code": "CPS6"
-  },
-  "CPS7": {
-   "code": "CPS7"
-  },
-  "CPT44Z": {
-   "code": "CPT44Z"
-  },
-  "CPT66Z": {
-   "code": "CPT66Z"
-  },
-  "CPT88Z": {
-   "code": "CPT88Z"
-  },
-  "CS14": {
-   "code": "CS14"
-  },
-  "CS16": {
-   "code": "CS16"
-  },
-  "CS16Z": {
-   "code": "CS16",
-   "as": "finish"
-  },
-  "CS18": {
-   "code": "CS18"
-  },
-  "CS20": {
-   "code": "CS20"
   },
   "CS22": {
    "code": "CS22"
@@ -618,13 +489,6 @@
    "code": "DTT1Z",
    "as": "pack"
   },
-  "DTT2Z": {
-   "code": "DTT2Z"
-  },
-  "DTT2Z-R2": {
-   "code": "DTT2Z",
-   "as": "pack"
-  },
   "ECC66": {
    "code": "ECC66"
   },
@@ -644,21 +508,8 @@
   "ECCQ7.1-6SDS2.5": {
    "code": "ECCQ7.1-6SDS2.5"
   },
-  "EPB44": {
-   "code": "EPB44"
-  },
-  "EPB44A": {
-   "code": "EPB44A"
-  },
-  "EPB44HDG": {
-   "code": "EPB44",
-   "as": "finish"
-  },
   "EPB44PHDG": {
    "code": "EPB44PHDG"
-  },
-  "EPB66": {
-   "code": "EPB66"
   },
   "EPC4Z": {
    "code": "EPC4Z"
@@ -800,39 +651,11 @@
   "HD19": {
    "code": "HD19"
   },
-  "HD3B": {
-   "code": "HD3B"
-  },
-  "HD5B": {
-   "code": "HD5B"
-  },
-  "HD7B": {
-   "code": "HD7B"
-  },
-  "HD9B": {
-   "code": "HD9B"
-  },
-  "HDQ8-SDS3": {
-   "code": "HDQ8-SDS3"
-  },
-  "HDUE13-SDS3.5": {
-   "code": "HDUE13-SDS3.5"
-  },
   "HDUE3-SDS3": {
    "code": "HDUE3-SDS3"
   },
   "HDUE5-SDS3": {
    "code": "HDUE5-SDS3"
-  },
-  "HDUE9-SDS3.5": {
-   "code": "HDUE9-SDS3.5"
-  },
-  "HDUE9-SDS3.5HDG": {
-   "code": "HDUE9-SDS3.5",
-   "as": "finish"
-  },
-  "HETA16": {
-   "code": "HETA16"
   },
   "HETA20": {
    "code": "HETA20"
@@ -867,14 +690,8 @@
   "HGLTV5.518": {
    "code": "HGLTV5.518"
   },
-  "HGUS212-3": {
-   "code": "HGUS212-3"
-  },
   "HGUS3.25/12": {
    "code": "HGUS3.25/12"
-  },
-  "HGUS412": {
-   "code": "HGUS412"
   },
   "HGUS5.25/12": {
    "code": "HGUS5.25/12"
@@ -887,9 +704,6 @@
   },
   "HHUS210-4": {
    "code": "HHUS210-4"
-  },
-  "HHUS410": {
-   "code": "HHUS410"
   },
   "HHUS5.50/10": {
    "code": "HHUS5.50/10"
@@ -967,17 +781,11 @@
   "HSUL410": {
    "code": "HSUL410"
   },
-  "HSUR410": {
-   "code": "HSUR410"
-  },
   "HTC4": {
    "code": "HTC4"
   },
   "HTP37Z": {
    "code": "HTP37Z"
-  },
-  "HTS16": {
-   "code": "HTS16"
   },
   "HTS20": {
    "code": "HTS20"
@@ -999,13 +807,6 @@
   },
   "HTT4HDG": {
    "code": "HTT4",
-   "as": "finish"
-  },
-  "HTT5": {
-   "code": "HTT5"
-  },
-  "HTT5HDG": {
-   "code": "HTT5",
    "as": "finish"
   },
   "HTU26": {
@@ -1101,12 +902,6 @@
   "HUC66": {
    "code": "HUC66"
   },
-  "HUCQ210-3-SDS": {
-   "code": "HUCQ210-3-SDS"
-  },
-  "HUCQ612-SDS": {
-   "code": "HUCQ612-SDS"
-  },
   "HUS1.81/10": {
    "code": "HUS1.81/10"
   },
@@ -1122,9 +917,6 @@
   },
   "HUS28": {
    "code": "HUS28"
-  },
-  "HUS28-2TF": {
-   "code": "HUS28-2TF"
   },
   "ITS1.81/16": {
    "code": "ITS1.81/16"
@@ -1158,9 +950,6 @@
   },
   "IUS2.37/11.88": {
    "code": "IUS2.37/11.88"
-  },
-  "IUS2.37/16": {
-   "code": "IUS2.37/16"
   },
   "IUS2.56/11.88": {
    "code": "IUS2.56/11.88"
@@ -1315,10 +1104,6 @@
   "LSTI49": {
    "code": "LSTI49"
   },
-  "LTB20-R": {
-   "code": "LTB20",
-   "as": "pack"
-  },
   "LTHJA26": {
    "code": "LTHJA26"
   },
@@ -1344,14 +1129,8 @@
   "LTS20": {
    "code": "LTS20"
   },
-  "LTTI31": {
-   "code": "LTTI31"
-  },
   "LTTP2": {
    "code": "LTTP2"
-  },
-  "LU28": {
-   "code": "LU28"
   },
   "LU28R-18": {
    "code": "LU28R-18"
@@ -1375,10 +1154,6 @@
   },
   "LUS210-2Z": {
    "code": "LUS210-2",
-   "as": "finish"
-  },
-  "LUS210-3Z": {
-   "code": "LUS210-3",
    "as": "finish"
   },
   "LUS210PC": {
@@ -1494,15 +1269,6 @@
   "MGT": {
    "code": "MGT"
   },
-  "MIT311.88-2": {
-   "code": "MIT311.88-2"
-  },
-  "MIT411.88": {
-   "code": "MIT411.88"
-  },
-  "MIT418": {
-   "code": "MIT418"
-  },
   "MIU1.81/9": {
    "code": "MIU1.81/9"
   },
@@ -1551,9 +1317,6 @@
   },
   "MPB66Z": {
    "code": "MPB66Z"
-  },
-  "MPB88Z": {
-   "code": "MPB88Z"
   },
   "MST37": {
    "code": "MST37"
@@ -1666,9 +1429,6 @@
   "NCA2X8-16": {
    "code": "NCA2X8-16"
   },
-  "NS1": {
-   "code": "NS1"
-  },
   "NS2": {
    "code": "NS2"
   },
@@ -1723,28 +1483,8 @@
   "PC6Z": {
    "code": "PC6Z"
   },
-  "PF24": {
-   "code": "PF24"
-  },
-  "PF24Z-R": {
-   "code": "PF24",
-   "as": "pack+finish"
-  },
-  "PF26": {
-   "code": "PF26"
-  },
-  "PF26Z": {
-   "code": "PF26",
-   "as": "finish"
-  },
-  "PGT1.5Z-R": {
-   "code": "PGT1.5Z-R"
-  },
   "PGT2-R": {
    "code": "PGT2-R"
-  },
-  "PGT2E-R50": {
-   "code": "PGT2E-R50"
   },
   "PSCL 1/2-R50": {
    "code": "PSCL 1/2",
@@ -1824,9 +1564,6 @@
   "RTC22Z": {
    "code": "RTC22Z"
   },
-  "RTC2Z": {
-   "code": "RTC2Z"
-  },
   "RTC42": {
    "code": "RTC42"
   },
@@ -1854,15 +1591,6 @@
   },
   "S/HD10S": {
    "code": "S/HD10S"
-  },
-  "S/HDU4": {
-   "code": "S/HDU4"
-  },
-  "S/HDU6": {
-   "code": "S/HDU6"
-  },
-  "S/HDU9": {
-   "code": "S/HDU9"
   },
   "S/HJCT-KT": {
    "code": "S/HJCT-KT"
@@ -1897,10 +1625,6 @@
   },
   "SD10112R500": {
    "code": "SD10112",
-   "as": "pack"
-  },
-  "SD8X1.25-R": {
-   "code": "SD8X1.25",
    "as": "pack"
   },
   "SD9112R100": {
@@ -1946,10 +1670,6 @@
    "code": "SDWB22306DBB",
    "as": "pack"
   },
-  "SDWC15600-KT": {
-   "code": "SDWC15600",
-   "as": "pack"
-  },
   "SDWH19600DB-R50": {
    "code": "SDWH19600DB",
    "as": "pack"
@@ -1960,10 +1680,6 @@
   },
   "SDWH271200GR30": {
    "code": "SDWH271200G",
-   "as": "pack"
-  },
-  "SDWH27500SS-RP1": {
-   "code": "SDWH27500SS",
    "as": "pack"
   },
   "SDWH27600GR30": {
@@ -2060,9 +1776,6 @@
   "STCT": {
    "code": "STCT"
   },
-  "STHD10": {
-   "code": "STHD10"
-  },
   "STHD14": {
    "code": "STHD14"
   },
@@ -2076,15 +1789,8 @@
   "SUL2.56/14": {
    "code": "SUL2.56/14"
   },
-  "SUL210": {
-   "code": "SUL210"
-  },
   "SUL210-2": {
    "code": "SUL210-2"
-  },
-  "SUL210Z": {
-   "code": "SUL210",
-   "as": "finish"
   },
   "SUL26": {
    "code": "SUL26"
@@ -2127,14 +1833,8 @@
   "TB27": {
    "code": "TB27"
   },
-  "TC26": {
-   "code": "TC26"
-  },
   "THA213": {
    "code": "THA213"
-  },
-  "THA218": {
-   "code": "THA218"
   },
   "THA222-2": {
    "code": "THA222-2"
@@ -2144,9 +1844,6 @@
   },
   "THA418": {
    "code": "THA418"
-  },
-  "THA422": {
-   "code": "THA422"
   },
   "THA422-2": {
    "code": "THA422-2"
@@ -2210,17 +1907,8 @@
    "code": "TP57",
    "as": "pack"
   },
-  "TSF2-16": {
-   "code": "TSF2-16"
-  },
   "U210": {
    "code": "U210"
-  },
-  "U210R": {
-   "code": "U210R"
-  },
-  "U24": {
-   "code": "U24"
   },
   "U26": {
    "code": "U26"
@@ -2233,9 +1921,6 @@
   },
   "VGTL": {
    "code": "VGTL"
-  },
-  "VGTR": {
-   "code": "VGTR"
   },
   "VPA2": {
    "code": "VPA2"
